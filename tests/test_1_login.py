@@ -9,6 +9,7 @@ class TestLogin(BaseTest):
         title=self.loginpage.get_title(TestData.LOGIN_PAGE_TITLE)
         assert title==TestData.LOGIN_PAGE_TITLE
 
+    @pytest.mark.smoke
     @pytest.mark.parametrize("username,password,validity",TestData.LOGINDATA)
     def test_login(self,username,password,validity):
         self.loginpage=LoginPage(self.driver)

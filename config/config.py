@@ -29,12 +29,12 @@ class TestData:
     PRICES=["$29.99","$49.99"]
 
     #CHECKOUT PAGE
-    CHECKOUTDATA=[("sany","mushtaq","19002","valid"),
+    CHECKOUTDATA=[("john","logan","19002","valid"),
                  ("","","","invalid"),
                  ("","sany","1234","invalid"),
                  ("sany","","1234","invalid"),
                  ("1234","3456","5678","invalid"),
-                 ("sany@123","sany","sany","invalid")
+                 ("john","logan","johnlogan","invalid")
                 
     ]
     PRICETOTAL="86.38"
