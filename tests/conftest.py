@@ -1,4 +1,3 @@
-
 from config.config import TestData
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
@@ -9,9 +8,8 @@ from pages.login import LoginPage
 
 @pytest.fixture
 def setup_driver():
-
+     #disabling notifications if any by the chrome browser
     options = Options()
-
     options.add_argument("--disable-notifications")
 
     prefs = {

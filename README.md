@@ -65,7 +65,6 @@ Each application page has its own Python class containing relevant locators and 
 
 ##     Project Structure
 
-'''text
 SauceDemo-automation/
 |
 |___ bugs/
